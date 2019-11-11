@@ -13,4 +13,4 @@ The simplest approach would be a map holding all entities that can be queried by
 For the path network graph we can experiment with using [scala-graph](https://scala-graph.org)
 With scala-graph we can have a graph with weighted labeled directional edges. This will allow us to specify additional information on each edge including the path the edge takes in between the nodes.
 
-`case class World(entities: Map[Long, Entity], pathNetwork: Graph[Intersection, WLDiEdge]) {}
+`case class World(entities: Map[Long, Entity], pathNetwork: Graph[Intersection, WLDiEdge]) {}`
